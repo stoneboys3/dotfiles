@@ -1,0 +1,23 @@
+return {
+--     "nvim-treesitter/nvim-treesitter",
+--     event = { "BufReadPost", "BufNewFile" },
+--     cmd = { "TSInstall", "TSBufEnable", "TSBufDisable", "TSModuleInfo" },
+--     build = ":TSUpdate",
+--     dependencies = {
+--       "apple/pkl-neovim",
+--     },
+--     config = function(_, opts)
+--       require("nvim-treesitter.configs").setup({
+--       ensure_installed = {
+--         "go",
+--         "lua",
+--         "rust",
+--       },
+--       highlight = {
+--         enable = true,
+--         use_languagetree = true,
+--       },
+--       indent = { enable = true },
+--       })
+--     end
+}
